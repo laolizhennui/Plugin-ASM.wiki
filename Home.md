@@ -1,1 +1,1 @@
-Welcome to the Plugin-ASM wiki!
+[添加依赖](https://github.com/laolizhennui/Plugin-ASM/wiki/%E6%B7%BB%E5%8A%A0%E4%BE%9D%E8%B5%96)
